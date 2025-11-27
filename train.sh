@@ -1,0 +1,11 @@
+python finetune_maya1voice_japanese.py \
+  --model_path . \
+  --train_file train_ja_jsut.jsonl \
+  --output_dir outputs/maya1voice-ja-ft \
+  --batch_size 1 \
+  --grad_accum_steps 16 \
+  --logging_steps 1 \
+  --num_train_epochs 6 \
+  --learning_rate 5e-5 \
+  --use_lora True \
+  --bf16
