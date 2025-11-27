@@ -44,8 +44,8 @@ def merge_jsonl_files(input_paths, output_path):
 def load_own_dataset(dataset_name):
     import csv
     import json
-    input_path = f"/mnt/data/issey.sukeda/maya1/dataset/jsut_ver1.1/{dataset_name}/transcript_utf8.txt"
-    output_path = f"/mnt/data/issey.sukeda/maya1/dataset/jsut_ver1.1/{dataset_name}/metadata.csv"
+    input_path = f"/mnt/dataset/jsut_ver1.1/{dataset_name}/transcript_utf8.txt"
+    output_path = f"/mnt/dataset/jsut_ver1.1/{dataset_name}/metadata.csv"
     with open(input_path, encoding="utf-8") as fin, open(output_path, "w", newline="", encoding="utf-8") as fout:
         writer = csv.writer(fout)
         writer.writerow(["file_name", "transcript"])  # ヘッダ必須
@@ -56,7 +56,7 @@ def load_own_dataset(dataset_name):
 
     dataset = load_dataset(
         "audiofolder",
-        data_dir=f"/mnt/data/issey.sukeda/maya1/dataset/jsut_ver1.1/{dataset_name}",
+        data_dir=f"/mnt/dataset/jsut_ver1.1/{dataset_name}",
         split="train"
     )
     return dataset

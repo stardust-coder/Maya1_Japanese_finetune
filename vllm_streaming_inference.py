@@ -459,10 +459,7 @@ async def main():
     """
     
     # Configuration
-    MODEL_PATH = "/home/issey.sukeda/maya1"  # Local model path
-    # MODEL_PATH = "/home/issey.sukeda/maya1/outputs/maya1voice-ja-ft"
-    # MODEL_PATH = "/home/issey.sukeda/maya1/outputs/maya1voice-ja-lora-merged"
-
+    MODEL_PATH = "/home/maya1"  # Local model path
     DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
     
     print("=" * 80)

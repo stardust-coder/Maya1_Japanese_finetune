@@ -1,9 +1,9 @@
 from transformers import AutoModelForCausalLM, AutoTokenizer
 from peft import PeftModel
 
-BASE_MODEL_PATH = "/home/issey.sukeda/maya1"          # 元の Maya-1-Voice
-LORA_MODEL_PATH = "/home/issey.sukeda/maya1/outputs/maya1voice-ja-ft/checkpoint-2000"          # peft Trainer の output_dir
-MERGED_OUTPUT_DIR = "/home/issey.sukeda/maya1/outputs/maya1voice-ja-lora-merged"  # 新しい保存先
+BASE_MODEL_PATH = "/home/maya1"          # 元の Maya-1-Voice
+LORA_MODEL_PATH = "/home/maya1/outputs/maya1voice-ja-ft/checkpoint-2000"          # peft Trainer の output_dir
+MERGED_OUTPUT_DIR = "/home/maya1/outputs/maya1voice-ja-lora-merged"  # 新しい保存先
 
 print("🚀 Loading base model...")
 base_model = AutoModelForCausalLM.from_pretrained(
